@@ -1,8 +1,8 @@
 import numpy as np
 import pdb
 from scipy.interpolate import griddata
-from utilities.imaging.man import stripnans,nearestNaN
-import utilities.imaging.analysis as alsis
+from man import stripnans,nearestNaN
+import analysis as alsis
 import scipy.integrate 
 #from axroOptimization.anime_functions import init_subplots
 import matplotlib.pyplot as plt
