@@ -2,7 +2,7 @@
 from matplotlib.pyplot import *
 from numpy import *
 import numpy as np
-import utilities.figure_plotting as fp
+import figure_plotting as fp
 from matplotlib.colors import LogNorm
 import pdb
 
