@@ -1,7 +1,7 @@
 import numpy as np
-import imaging.man as man
-import imaging.analysis as alsis
-from imaging.zernikemod import fitimg
+import man as man
+import analysis as alsis
+from zernikemod import fitimg
 import metrology
 
 def make_radial_aperture_image(d_input, dx, radius, center_coords=None, stripnans=False, subtractmean=False):
